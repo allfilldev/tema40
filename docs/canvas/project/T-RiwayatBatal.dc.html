@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Batalkan transaksi</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#8E1B2E;text-decoration:none}
+button{font-family:inherit;cursor:pointer;margin:0}
+.tn{font-variant-numeric:tabular-nums}
+.afd-logo{-webkit-mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat;mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat}
+</style>
+</helmet>
+<div style="width:1280px;height:800px;display:flex;flex-direction:column;font-family:'Golos Text',system-ui,sans-serif;color:#1C1214;background:#F4F4F6;overflow:hidden;position:relative">
+<header style="height:64px;flex:none;display:flex;align-items:center;gap:10px;padding:0 16px;background:#FFFFFF;border-bottom:1px solid #E4E3E7;box-sizing:border-box">
+<div style="width:200px"><div style="font-size:18px;font-weight:800">Bakso Lestari</div><div style="font-size:12px;color:#615A5D">Shift 1 · Rina · buka 10.02</div></div>
+<nav aria-label="Menu utama" style="display:flex;gap:2px;flex:1"><a href="O3-Tablet-Pesanan.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Pesanan</a><a href="T-Meja.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Meja <span class="tn" style="min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:99px;background:#FFF4D6;color:#7A4D00;border:1px solid #B7791F;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center">3</span></a><a href="T-Riwayat.dc.html" aria-current="page" style="height:44px;padding:0 12px;border-radius:10px;background:#FBEDEF;color:#8E1B2E;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Riwayat</a><a href="T-Laporan.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Laporan</a><a href="T-Info.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Info</a></nav>
+<a href="T-Kas.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="2.5"></circle></svg>Kas</a><a href="T-AturHabis.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12h8"></path></svg>Atur habis</a><a href="T-TutupShift.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;">Tutup shift</a>
+<a href="T-Login.dc.html" aria-label="Kunci layar" style="width:44px;height:44px;border-radius:12px;border:1.5px solid #85808A;color:#1C1214;display:flex;align-items:center;justify-content:center;box-sizing:border-box"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></a>
+</header>
+<div role="status" style="flex:none;display:flex;align-items:center;gap:12px;background:#FFF4D6;padding:8px 16px;border-bottom:1px solid #B7791F"><span style="flex:1;font-size:14px;color:#7A4D00"><b>Belum dicadangkan 8 hari.</b> Data hanya ada di browser tablet ini.</span><a href="T-Info.dc.html" style="height:40px;padding:0 14px;border-radius:10px;border:1.5px solid #7A4D00;background:#FFFFFF;color:#7A4D00;font-size:14px;font-weight:700;display:flex;align-items:center;box-sizing:border-box">Cadangkan</a></div>
+<div style="flex:1;min-height:0;display:flex">
+<main style="flex:1;min-width:0;padding:16px 20px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h1 style="margin:0;font-size:24px;font-weight:800">Riwayat hari ini</h1><span class="tn" style="font-size:15px;color:#615A5D">Shift 1 · 5 transaksi, 1 dibatalkan · penjualan Rp307.000</span></div>
+<div style="display:flex;gap:8px"><button type="button" style="height:44px;padding:0 16px;border-radius:99px;font-size:14px;font-weight:700;background:#1C1214;color:#FFFFFF;border:1.5px solid #1C1214">Semua</button><button type="button" style="height:44px;padding:0 16px;border-radius:99px;font-size:14px;font-weight:700;background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A">Tunai</button><button type="button" style="height:44px;padding:0 16px;border-radius:99px;font-size:14px;font-weight:700;background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A">QRIS</button><button type="button" style="height:44px;padding:0 16px;border-radius:99px;font-size:14px;font-weight:700;background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A">Campur</button><button type="button" style="height:44px;padding:0 16px;border-radius:99px;font-size:14px;font-weight:700;background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A">Dibatalkan</button><button type="button" style="height:44px;padding:0 16px;border-radius:99px;font-size:14px;font-weight:700;background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A">Kas</button></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="7"><button type="button" onClick="{{r.pick}}" style="height:60px;border-radius:12px;padding:0 16px;display:grid;grid-template-columns:70px 70px minmax(0,1fr) 100px 130px 120px;align-items:center;gap:8px;text-align:left;color:#1C1214;font-size:15px;{{r.rowStyle}}"><span class="tn" style="font-weight:800">#{{r.id}}</span><span class="tn" style="color:#615A5D">{{r.jam}}</span><span style="font-weight:700">{{r.ket}}</span><span style="color:#615A5D">{{r.met}}</span><span class="tn" style="font-weight:800;text-align:right;{{r.amtStyle}}">{{r.amt}}</span><span style="justify-self:end;font-size:12px;font-weight:800;border-radius:99px;padding:4px 10px;{{r.stStyle}}">{{r.st}}</span></button></sc-for>
+</div>
+</main>
+<aside style="width:400px;flex:none;background:#1C1214;color:#FFFFFF;display:flex;flex-direction:column;padding:20px;gap:10px;box-sizing:border-box">
+<div style="font-size:14px;color:#C9C2C5" class="tn">#{{cur.id}} · {{cur.jam}} · Rina</div>
+<div style="font-size:26px;font-weight:800">{{cur.ket}}</div>
+<div style="border-top:1px dashed #4A3F42;padding-top:10px;display:flex;flex-direction:column;gap:8px;font-size:16px"><sc-for list="{{curItems}}" as="i" hint-placeholder-count="3"><div>{{i.t}}</div></sc-for></div>
+<sc-if value="{{curBatal}}" hint-placeholder-val="{{false}}"><div style="background:#FDEEEA;color:#C8341A;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700">Dibatalkan · alasan: {{curAlasan}}</div></sc-if>
+<div style="flex:1"></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed #4A3F42;padding-top:12px"><span style="color:#C9C2C5;font-weight:700">{{cur.met}}</span><span class="tn" style="font-size:36px;font-weight:800">{{curAmt}}</span></div>
+<sc-if value="{{curLunas}}" hint-placeholder-val="{{true}}"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+<button type="button" onClick="{{openSheet}}" style="height:52px;border-radius:12px;border:1.5px solid #F08A72;background:transparent;color:#F08A72;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>Batalkan</button>
+<a href="T-Struk.dc.html" style="height:52px;border-radius:12px;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H4v-7h16v7h-3M7 14h10v7H7z"></path></svg>Cetak ulang</a></div></sc-if>
+</aside>
+</div>
+<sc-if value="{{sheet}}" hint-placeholder-val="{{false}}">
+<button type="button" aria-label="Tutup" onClick="{{closeSheet}}" style="position:absolute;inset:0;background:rgba(28,18,20,0.45);border:0"></button>
+<section aria-label="Batalkan transaksi" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:520px;background:#FFFFFF;border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<h2 style="margin:0;font-size:24px;font-weight:800">Batalkan #{{cur.id}}?</h2>
+<p style="margin:0;font-size:15px;color:#3D3639;line-height:1.5">Transaksi tidak dihapus. Statusnya jadi Dibatalkan dan tidak dihitung sebagai penjualan.</p>
+<div style="font-size:14px;font-weight:700;color:#615A5D">Alasan (wajib)</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><sc-for list="{{reasons}}" as="r" hint-placeholder-count="4"><button type="button" onClick="{{r.pick}}" style="height:48px;border-radius:12px;font-size:15px;font-weight:700;{{r.style}}">{{r.label}}</button></sc-for></div>
+<sc-if value="{{showBack}}" hint-placeholder-val="{{true}}"><div style="display:flex;align-items:center;gap:8px"><span style="flex:1;font-size:15px;font-weight:700">Uang tunai dikembalikan ke pelanggan?</span><button type="button" onClick="{{backYa}}" style="height:44px;padding:0 16px;border-radius:10px;font-weight:700;{{yaStyle}}">Ya</button><button type="button" onClick="{{backTidak}}" style="height:44px;padding:0 16px;border-radius:10px;font-weight:700;{{tidakStyle}}">Tidak</button></div></sc-if>
+<sc-if value="{{needReason}}" hint-placeholder-val="{{true}}"><div style="font-size:13px;color:#C8341A">Pilih alasan dulu.</div></sc-if>
+<div style="display:flex;gap:10px;justify-content:flex-end"><button type="button" onClick="{{closeSheet}}" style="height:52px;padding:0 18px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700">Tidak jadi</button>
+<button type="button" onClick="{{confirm}}" style="height:52px;padding:0 18px;border-radius:12px;border:1.5px solid #C8341A;background:#FFFFFF;color:#C8341A;font-size:15px;font-weight:800;display:flex;align-items:center;gap:6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>{{confirmText}}</button></div>
+</section>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+const TX=[
+{id:'014',jam:'12.31',ket:'Meja 3',met:'Campur',amt:151000,st:'Lunas',items:['2x Mi Ayam Bakso','6x Es Teh','4x Bakso Urat','2x Tahu bakso','1x Es Jeruk'],tunai:true},
+{id:'013',jam:'12.20',ket:'Bungkus',met:'Tunai',amt:42000,st:'Lunas',items:['2x Bakso Campur','Biaya bungkus 2 porsi'],tunai:true},
+{id:'012',jam:'12.11',ket:'Meja 5',met:'QRIS',amt:50000,st:'Lunas',items:['1x Bakso Urat','1x Mi Ayam Pangsit','1x Es Jeruk','1x Es Teh','2x Kerupuk'],tunai:false},
+{id:'K2',jam:'12.05',ket:'Kas keluar · Es batu',met:'Kas',amt:-25000,st:'Kas',items:['Es batu'],kas:true},
+{id:'011',jam:'11.58',ket:'Bungkus',met:'Tunai',amt:20000,st:'Dibatalkan',items:['1x Bakso Telur'],alasan:'Salah input',tunai:true},
+{id:'010',jam:'11.40',ket:'Meja 1',met:'Tunai',amt:64000,st:'Lunas',items:['2x Bakso Halus','2x Mi Ayam','2x Es Teh'],tunai:true},
+{id:'K1',jam:'10.10',ket:'Kas masuk · Tambah receh',met:'Kas',amt:50000,st:'Kas',items:['Tambah receh'],kas:true}];
+const INIT={"sheet":true,"sel":"013"};
+const REASONS=['Salah input','Pelanggan batal','Tercatat dua kali','Lainnya'];
+const nf=n=>String(Math.abs(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+class Component extends DCLogic {
+  constructor(p){super(p);this.state=Object.assign({sel:'013',sheet:false,reason:'',back:'ya',done:{}},INIT);}
+  renderVals(){
+    const st=this.state;
+    const stOf=t=>st.done[t.id]?'Dibatalkan':t.st;
+    const rows=TX.map(t=>{const s=stOf(t);return {id:t.id,jam:t.jam,ket:t.ket,met:t.met,amt:(t.amt<0?'−':'')+nf(t.amt),st:s,pick:()=>this.setState({sel:t.id,sheet:false,reason:''}),
+      rowStyle:st.sel===t.id?'background:#FBEDEF;border:1.5px solid #8E1B2E;':'background:#FFFFFF;border:1.5px solid #FFFFFF;',
+      stStyle:s==='Lunas'?'background:#E7F5EC;color:#1E7A45;':(s==='Dibatalkan'?'background:#FDEEEA;color:#C8341A;':'background:#E9E8EC;color:#3D3639;'),
+      amtStyle:s==='Dibatalkan'?'text-decoration:line-through;color:#615A5D;':''};});
+    const cur=TX.find(t=>t.id===st.sel);const cs=stOf(cur);
+    return {rows:rows,cur:cur,curAmt:'Rp'+nf(cur.amt),curItems:cur.items.map(x=>({t:x})),curLunas:cs==='Lunas',curBatal:cs==='Dibatalkan',curKas:cs==='Kas',
+      curAlasan:st.done[cur.id]?st.done[cur.id]:(cur.alasan||''),
+      openSheet:()=>this.setState({sheet:true,reason:''}),closeSheet:()=>this.setState({sheet:false}),sheet:st.sheet,
+      reasons:REASONS.map(r=>({label:r,pick:()=>this.setState({reason:r}),style:st.reason===r?'background:#1C1214;color:#FFFFFF;border:1.5px solid #1C1214;':'background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;'})),
+      showBack:!!cur.tunai,backYa:()=>this.setState({back:'ya'}),backTidak:()=>this.setState({back:'tidak'}),
+      yaStyle:st.back==='ya'?'background:#1C1214;color:#FFFFFF;border:1.5px solid #1C1214;':'background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;',
+      tidakStyle:st.back==='tidak'?'background:#1C1214;color:#FFFFFF;border:1.5px solid #1C1214;':'background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;',
+      needReason:!st.reason,hasReason:!!st.reason,confirmText:'Batalkan Rp'+nf(cur.amt),
+      confirm:()=>{if(!st.reason)return;const d=Object.assign({},st.done);d[cur.id]=st.reason;this.setState({done:d,sheet:false});}};
+  }
+}
+</script>
+</body>
+</html>

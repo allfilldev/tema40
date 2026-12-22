@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Error: penyimpanan diblokir</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#8E1B2E;text-decoration:none}
+button{font-family:inherit;cursor:pointer;margin:0}
+.tn{font-variant-numeric:tabular-nums}
+.afd-logo{-webkit-mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat;mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat}
+</style>
+</helmet>
+<div style="width:1280px;height:800px;display:flex;flex-direction:column;font-family:'Golos Text',system-ui,sans-serif;color:#1C1214;background:#F4F4F6;overflow:hidden;position:relative">
+
+<div style="flex:1;display:flex;align-items:center;justify-content:center;padding:32px">
+<div style="width:640px;background:#FFFFFF;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box;border:1.5px solid #C8341A">
+<div style="width:56px;height:56px;border-radius:16px;background:#FDEEEA;color:#C8341A;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C8341A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"></path><path d="M12 10v5M12 18h.01"></path></svg></div>
+<h1 style="margin:0;font-size:30px;font-weight:800">Browser ini tidak mengizinkan aplikasi menyimpan data.</h1>
+<p style="margin:0;font-size:17px;color:#3D3639;line-height:1.55">Biasanya karena mode penyamaran (incognito) atau pengaturan situs yang memblokir penyimpanan. Tanpa penyimpanan, transaksi tidak bisa dicatat.</p>
+<ul style="margin:0;padding-left:20px;font-size:16px;color:#3D3639;line-height:1.7"><li>Buka Pentol di tab biasa, bukan mode penyamaran.</li><li>Izinkan cookie dan data situs untuk alamat ini.</li></ul>
+<div style="display:flex;gap:10px"><button type="button" style="height:56px;padding:0 22px;border-radius:12px;border:0;background:#8E1B2E;color:#FFFFFF;font-size:17px;font-weight:800">Coba lagi</button><button type="button" style="height:56px;padding:0 18px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:16px;font-weight:700">Pakai tanpa simpan</button></div>
+<div style="font-size:14px;color:#C8341A;background:#FDEEEA;border-radius:10px;padding:10px 12px">Mode tanpa simpan memakai pita merah tetap: data hilang saat tab ditutup.</div>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+  renderVals(){ return {}; }
+}
+</script>
+</body>
+</html>

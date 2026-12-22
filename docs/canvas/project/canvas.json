@@ -1,0 +1,374 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-18T09:09:04Z"
+ },
+ "title": "Pentol: mockup kasir",
+ "launch": {
+  "view": "canvas",
+  "page": "pentol"
+ },
+ "pages": [
+  {
+   "id": "pentol",
+   "name": "pentol"
+  },
+  {
+   "id": "arsip",
+   "name": "arsip"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "Opsi 1 · Pesanan tablet",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O1-Tablet-Bayar.dc.html": {
+   "x": 1360,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "Opsi 1 · Bayar tablet",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O1-HP-Pesanan.dc.html": {
+   "x": 2720,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Opsi 1 · Pesanan HP",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O1-HP-Bayar.dc.html": {
+   "x": 3190,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Opsi 1 · Bayar HP",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O2-Tablet-Pesanan.dc.html": {
+   "x": 0,
+   "y": 1524,
+   "w": 1280,
+   "h": 800,
+   "title": "Opsi 2 · Pesanan tablet",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O2-Tablet-Bayar.dc.html": {
+   "x": 1360,
+   "y": 1524,
+   "w": 1280,
+   "h": 800,
+   "title": "Opsi 2 · Bayar tablet",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O2-HP-Pesanan.dc.html": {
+   "x": 2720,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Opsi 2 · Pesanan HP",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O2-HP-Bayar.dc.html": {
+   "x": 3190,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Opsi 2 · Bayar HP",
+   "page": "arsip",
+   "is_interactive": true
+  },
+  "O3-Tablet-Pesanan.dc.html": {
+   "x": 2720,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Pesanan",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "O3-Tablet-Bayar.dc.html": {
+   "x": 1360,
+   "y": 1460,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Bayar (tunai, QRIS, campur)",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "O3-HP-Pesanan.dc.html": {
+   "x": 0,
+   "y": 4940,
+   "w": 390,
+   "h": 844,
+   "title": "HP · Pesanan",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "O3-HP-Bayar.dc.html": {
+   "x": 470,
+   "y": 4940,
+   "w": 390,
+   "h": 844,
+   "title": "HP · Bayar",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Login.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Login PIN",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-BukaShift.dc.html": {
+   "x": 1360,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Buka shift",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Detail.dc.html": {
+   "x": 4080,
+   "y": 300,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Pilihan detail dan Pisah 1 porsi",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Meja.dc.html": {
+   "x": 0,
+   "y": 1460,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Meja dan open bill",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Struk.dc.html": {
+   "x": 2720,
+   "y": 1460,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Struk dan tiket dapur",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Kas.dc.html": {
+   "x": 4080,
+   "y": 1460,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Kas keluar dan masuk",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Riwayat.dc.html": {
+   "x": 0,
+   "y": 2620,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Riwayat",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-RiwayatBatal.dc.html": {
+   "x": 1360,
+   "y": 2620,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Batalkan transaksi",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-AturHabis.dc.html": {
+   "x": 2720,
+   "y": 2620,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Atur menu habis",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-TutupShift.dc.html": {
+   "x": 4080,
+   "y": 2620,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Tutup shift dan selisih kas",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Laporan.dc.html": {
+   "x": 0,
+   "y": 3780,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Laporan",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Info.dc.html": {
+   "x": 1360,
+   "y": 3780,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Info, data, ShowcaseCTA",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-Kosong.dc.html": {
+   "x": 2720,
+   "y": 3780,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Riwayat kosong",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-PesananKosong.dc.html": {
+   "x": 4080,
+   "y": 3780,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Keranjang kosong",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-ErrorPenuh.dc.html": {
+   "x": 5440,
+   "y": 3780,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Error: penyimpanan penuh",
+   "page": "pentol",
+   "is_interactive": true
+  },
+  "T-ErrorBlokir.dc.html": {
+   "x": 6800,
+   "y": 3780,
+   "w": 1280,
+   "h": 800,
+   "title": "Tablet · Error: penyimpanan diblokir",
+   "page": "pentol",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "O1-Tablet-Bayar.dc.html",
+  "O1-HP-Pesanan.dc.html",
+  "O1-HP-Bayar.dc.html",
+  "O2-Tablet-Pesanan.dc.html",
+  "O2-Tablet-Bayar.dc.html",
+  "O2-HP-Pesanan.dc.html",
+  "O2-HP-Bayar.dc.html",
+  "O3-Tablet-Pesanan.dc.html",
+  "O3-Tablet-Bayar.dc.html",
+  "O3-HP-Pesanan.dc.html",
+  "O3-HP-Bayar.dc.html",
+  "T-Login.dc.html",
+  "T-BukaShift.dc.html",
+  "T-Detail.dc.html",
+  "T-Meja.dc.html",
+  "T-Struk.dc.html",
+  "T-Kas.dc.html",
+  "T-Riwayat.dc.html",
+  "T-RiwayatBatal.dc.html",
+  "T-AturHabis.dc.html",
+  "T-TutupShift.dc.html",
+  "T-Laporan.dc.html",
+  "T-Info.dc.html",
+  "T-Kosong.dc.html",
+  "T-PesananKosong.dc.html",
+  "T-ErrorPenuh.dc.html",
+  "T-ErrorBlokir.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": 0,
+   "text": "Opsi 1 · Papan: ubin teks, rail kiri, keranjang terang",
+   "kind": "title1",
+   "maxW": 3580,
+   "page": "arsip"
+  },
+  "t2": {
+   "x": 0,
+   "y": 1264,
+   "text": "Opsi 2 · Etalase: ubin bergambar, navigasi atas, stepper di keranjang",
+   "kind": "title1",
+   "maxW": 3580,
+   "page": "arsip"
+  },
+  "p1": {
+   "x": 0,
+   "y": 40,
+   "text": "Mulai dan pesanan",
+   "kind": "title1",
+   "maxW": 8080,
+   "page": "pentol"
+  },
+  "p2": {
+   "x": 0,
+   "y": 1200,
+   "text": "Meja, bayar, struk, kas",
+   "kind": "title1",
+   "maxW": 8080,
+   "page": "pentol"
+  },
+  "p3": {
+   "x": 0,
+   "y": 2360,
+   "text": "Riwayat, menu habis, tutup shift",
+   "kind": "title1",
+   "maxW": 8080,
+   "page": "pentol"
+  },
+  "p4": {
+   "x": 0,
+   "y": 3520,
+   "text": "Laporan, data, keadaan kosong dan error",
+   "kind": "title1",
+   "maxW": 8080,
+   "page": "pentol"
+  },
+  "p5": {
+   "x": 0,
+   "y": 4680,
+   "text": "HP (layar lain menyusul setelah review)",
+   "kind": "title1",
+   "maxW": 3000,
+   "page": "pentol"
+  },
+  "s1": {
+   "x": 5440,
+   "y": 300,
+   "w": 520,
+   "text": "Cara mencoba: tekan Play di artboard. Ketuk menu untuk menambah, ketuk baris keranjang untuk detail dan Pisah 1 porsi. Navigasi atas, tombol Bayar, Simpan ke meja, Kas, Tutup shift, dan Kunci berpindah antar artboard. PIN demo 1234.",
+   "size": "m",
+   "fill": "orange",
+   "page": "pentol"
+  }
+ },
+ "designSystems": []
+}

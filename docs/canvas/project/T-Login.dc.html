@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Login PIN</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#8E1B2E;text-decoration:none}
+button{font-family:inherit;cursor:pointer;margin:0}
+.tn{font-variant-numeric:tabular-nums}
+.afd-logo{-webkit-mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat;mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat}
+</style>
+</helmet>
+<div style="width:1280px;height:800px;display:flex;flex-direction:column;font-family:'Golos Text',system-ui,sans-serif;color:#1C1214;background:#F4F4F6;overflow:hidden;position:relative">
+
+<div style="flex:1;display:flex">
+<section style="flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:40px 48px;box-sizing:border-box">
+<div><div style="font-size:15px;font-weight:700;color:#615A5D">Jumat, 18 Desember 2026 · 10.02</div>
+<h1 style="margin:12px 0 0;font-size:56px;font-weight:800;line-height:1.05;letter-spacing:-0.02em">Bakso Lestari</h1>
+<p style="margin:12px 0 0;font-size:20px;color:#3D3639;max-width:460px;line-height:1.45">Kasir Pentol. Catat pesanan, terima uang, tutup laci, semua dari tablet ini.</p></div>
+<div style="display:flex;flex-direction:column;gap:12px;max-width:470px">
+<div style="background:#FFFFFF;border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:15px;font-weight:800">Pertama kali membuka?</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><button type="button" style="height:52px;border-radius:12px;border:1.5px solid #1C1214;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700">Mulai dengan data contoh</button><button type="button" style="height:52px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700">Mulai kosong</button></div>
+<div style="font-size:13px;color:#615A5D;line-height:1.45">Data contoh mengisi riwayat 14 hari supaya laporan bisa dicoba. Bisa dihapus lewat Info, Reset data demo.</div>
+</div>
+<div style="display:flex;align-items:center;gap:14px;background:#1C1214;color:#FFFFFF;border-radius:16px;padding:14px 16px">
+<div class="afd-logo" aria-label="All Fill Dev" style="width:64px;height:45px;flex:none;background-color:#F4A9B5"></div>
+<div style="flex:1;font-size:14px;line-height:1.4;color:#C9C2C5"><b style="color:#FFFFFF">Tema Pentol oleh All Fill Dev.</b> Mau aplikasi kasir seperti ini untuk warung Anda?</div>
+<a href="https://wa.me/62895326422692?text=Halo%20All%20Fill%20Dev%2C%20saya%20tertarik%20dengan%20tema%20Pentol%20(aplikasi%20kasir)." style="height:48px;padding:0 16px;border-radius:12px;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:800;display:flex;align-items:center;white-space:nowrap">Tanya via WhatsApp</a>
+</div>
+</div>
+</section>
+<section style="width:520px;flex:none;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px;box-sizing:border-box">
+<div style="font-size:20px;font-weight:800">{{hint}}</div>
+<div style="display:flex;gap:16px"><sc-for list="{{dots}}" as="d" hint-placeholder-count="4"><span style="width:20px;height:20px;border-radius:99px;box-sizing:border-box;{{d.style}}"></span></sc-for></div>
+<div style="display:grid;grid-template-columns:repeat(3,96px);gap:10px"><sc-for list="{{keys}}" as="k" hint-placeholder-count="12"><sc-if value="{{k.show}}" hint-placeholder-val="{{true}}"><button type="button" aria-label="{{k.aria}}" onClick="{{k.press}}" class="tn" style="height:72px;border-radius:14px;border:1px solid #E4E3E7;background:#F4F4F6;color:#1C1214;font-size:28px;font-weight:700">{{k.label}}</button></sc-if><sc-if value="{{k.blank}}" hint-placeholder-val="{{false}}"><span></span></sc-if></sc-for></div>
+<sc-if value="{{ok}}" hint-placeholder-val="{{false}}"><a href="T-BukaShift.dc.html" style="width:308px;height:60px;border-radius:14px;background:#8E1B2E;color:#FFFFFF;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center">Masuk</a></sc-if>
+<sc-if value="{{notOk}}" hint-placeholder-val="{{true}}"><div style="font-size:14px;color:#615A5D">PIN demo: <b class="tn" style="color:#1C1214">1234</b></div></sc-if>
+<div style="font-size:13px;color:#615A5D;text-align:center;max-width:320px;line-height:1.45">PIN hanya mengunci layar di perangkat ini, bukan pengaman data.</div>
+</section>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+const PIN='1234';
+class Component extends DCLogic {
+  constructor(p){super(p);this.state={pin:'',err:false};}
+  renderVals(){
+    const st=this.state;
+    const keys=['1','2','3','4','5','6','7','8','9','','0','⌫'].map(k=>({label:k,blank:k==='',show:k!=='',aria:k==='⌫'?'Hapus angka':'Angka '+k,press:()=>{let p=st.pin;if(k==='⌫')p=p.slice(0,-1);else if(p.length<4)p=p+k;this.setState({pin:p,err:p.length===4&&p!==PIN});}}));
+    const dots=[0,1,2,3].map(i=>({style:i<st.pin.length?'background:#1C1214;border:2px solid #1C1214;':'background:transparent;border:2px solid #85808A;'}));
+    return {keys:keys,dots:dots,ok:st.pin===PIN,notOk:st.pin!==PIN,err:st.err,hint:st.err?'PIN salah. Coba lagi.':'Masukkan PIN kasir'};
+  }
+}
+</script>
+</body>
+</html>

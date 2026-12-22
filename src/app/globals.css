@@ -1,0 +1,135 @@
+@import 'tailwindcss';
+
+/* Token desain, palet Marun Sambal (PRD 9). Jangan menulis hex mentah di komponen. */
+@theme {
+  --font-sans: var(--font-golos), 'Golos Text', system-ui, sans-serif;
+
+  --color-marun: #8e1b2e;
+  --color-marun-tekan: #74141f;
+  --color-marun-tint: #fbedef;
+  --color-marun-terang: #f4a9b5;
+  --color-tinta: #1c1214;
+  --color-tinta-2: #2a1f22;
+  --color-tinta-3: #3a2e31;
+  --color-garis-gelap: #4a3f42;
+  --color-garis-gelap-2: #6e6265;
+  --color-teks-di-gelap: #c9c2c5;
+  --color-teks-isi: #3d3639;
+  --color-teks-sekunder: #615a5d;
+  --color-permukaan: #f4f4f6;
+  --color-permukaan-2: #fafafb;
+  --color-segmen: #e9e8ec;
+  --color-garis: #e4e3e7;
+  --color-garis-habis: #cfced4;
+  --color-garis-input: #85808a;
+  --color-batang: #d9d8dd;
+  --color-batang-2: #b8b4bc;
+  --color-lunas: #1e7a45;
+  --color-lunas-tint: #e7f5ec;
+  --color-batal: #c8341a;
+  --color-batal-tint: #fdeeea;
+  --color-batal-di-gelap: #f08a72;
+  --color-belum: #7a4d00;
+  --color-belum-tint: #fff4d6;
+  --color-belum-garis: #b7791f;
+  --color-habis-nama: #8a8590;
+  --color-logo: #8e1b2e;
+  --color-logo-light: #f4a9b5;
+
+  --radius-ubin: 14px;
+  --radius-foto: 12px;
+  --radius-kartu: 16px;
+  --radius-sheet: 20px;
+
+  --animate-kedip: kedip 120ms ease-out;
+  --animate-naik: naik 160ms ease-out;
+  --animate-turun: turun 160ms ease-out;
+  --animate-masuk-kanan: masuk-kanan 200ms ease-out;
+  --animate-masuk-bawah: masuk-bawah 200ms ease-out;
+  --animate-pudar: pudar 120ms ease-out;
+  --animate-centang: centang 240ms cubic-bezier(0.2, 0.9, 0.3, 1.3);
+
+  @keyframes kedip {
+    0% { background-color: var(--color-marun-tint); }
+    100% { background-color: #fff; }
+  }
+  @keyframes naik {
+    from { transform: translateY(12px); opacity: 0; }
+    to { transform: none; opacity: 1; }
+  }
+  @keyframes turun {
+    from { transform: translateY(-8px); opacity: 0; }
+    to { transform: none; opacity: 1; }
+  }
+  @keyframes masuk-kanan {
+    from { transform: translateX(100%); }
+    to { transform: none; }
+  }
+  @keyframes masuk-bawah {
+    from { transform: translateY(100%); }
+    to { transform: none; }
+  }
+  @keyframes pudar {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+  }
+  @keyframes centang {
+    from { transform: scale(0.4); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+}
+
+@layer base {
+  html {
+    font-variant-numeric: tabular-nums;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-tinta text-tinta antialiased;
+    font-family: var(--font-sans);
+    font-weight: 500;
+  }
+  button {
+    cursor: pointer;
+    font: inherit;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-marun);
+    outline-offset: 2px;
+  }
+  .gelap :focus-visible {
+    outline-color: var(--color-marun-terang);
+  }
+}
+
+.tn {
+  font-variant-numeric: tabular-nums;
+}
+
+.logo-mask {
+  -webkit-mask: url('/brand/allfilldev-logo.png') center / contain no-repeat;
+  mask: url('/brand/allfilldev-logo.png') center / contain no-repeat;
+}
+
+.gulir-tipis {
+  scrollbar-width: thin;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+.tanpa-scrollbar {
+  scrollbar-width: none;
+}
+.tanpa-scrollbar::-webkit-scrollbar {
+  display: none;
+}

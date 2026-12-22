@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kas keluar dan masuk</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#8E1B2E;text-decoration:none}
+button{font-family:inherit;cursor:pointer;margin:0}
+.tn{font-variant-numeric:tabular-nums}
+.afd-logo{-webkit-mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat;mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat}
+</style>
+</helmet>
+<div style="width:1280px;height:800px;display:flex;flex-direction:column;font-family:'Golos Text',system-ui,sans-serif;color:#1C1214;background:#F4F4F6;overflow:hidden;position:relative">
+<header style="height:64px;flex:none;display:flex;align-items:center;gap:10px;padding:0 16px;background:#FFFFFF;border-bottom:1px solid #E4E3E7;box-sizing:border-box">
+<div style="width:200px"><div style="font-size:18px;font-weight:800">Bakso Lestari</div><div style="font-size:12px;color:#615A5D">Shift 1 · Rina · buka 10.02</div></div>
+<nav aria-label="Menu utama" style="display:flex;gap:2px;flex:1"><a href="O3-Tablet-Pesanan.dc.html" aria-current="page" style="height:44px;padding:0 12px;border-radius:10px;background:#FBEDEF;color:#8E1B2E;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Pesanan</a><a href="T-Meja.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Meja <span class="tn" style="min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:99px;background:#FFF4D6;color:#7A4D00;border:1px solid #B7791F;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center">3</span></a><a href="T-Riwayat.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Riwayat</a><a href="T-Laporan.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Laporan</a><a href="T-Info.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Info</a></nav>
+<a href="T-Kas.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="2.5"></circle></svg>Kas</a><a href="T-AturHabis.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12h8"></path></svg>Atur habis</a><a href="T-TutupShift.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;">Tutup shift</a>
+<a href="T-Login.dc.html" aria-label="Kunci layar" style="width:44px;height:44px;border-radius:12px;border:1.5px solid #85808A;color:#1C1214;display:flex;align-items:center;justify-content:center;box-sizing:border-box"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></a>
+</header>
+<div style="flex:1;min-height:0;display:flex">
+<main style="flex:1;padding:20px 24px;display:flex;gap:20px;box-sizing:border-box">
+<section style="flex:1;background:#FFFFFF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+<h1 style="margin:0;font-size:24px;font-weight:800">Catat kas</h1>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border-radius:14px;background:#E9E8EC"><button type="button" onClick="{{setKeluar}}" style="height:48px;border-radius:10px;border:0;font-size:16px;font-weight:700;{{keluarStyle}}">Kas keluar</button><button type="button" onClick="{{setMasuk}}" style="height:48px;border-radius:10px;border:0;font-size:16px;font-weight:700;{{masukStyle}}">Kas masuk</button></div>
+<div class="tn" style="font-size:56px;font-weight:800;line-height:1.05">{{amtText}}</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><sc-for list="{{chips}}" as="c" hint-placeholder-count="4"><button type="button" onClick="{{c.pick}}" style="height:48px;padding:0 18px;border-radius:99px;font-size:15px;font-weight:700;{{c.style}}">{{c.label}}</button></sc-for></div>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:#615A5D">Keterangan lain<input type="text" placeholder="Beli sawi di pasar" style="height:48px;border-radius:12px;border:1.5px solid #85808A;padding:0 14px;font:inherit;font-size:16px;color:#1C1214"></label>
+<button type="button" onClick="{{save}}" style="height:64px;border-radius:14px;border:0;background:#8E1B2E;color:#FFFFFF;font-size:19px;font-weight:800;margin-top:auto">{{saveText}}</button>
+</section>
+<section style="width:300px;display:flex;flex-direction:column;gap:8px"><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px"><sc-for list="{{keys}}" as="k" hint-placeholder-count="12"><button type="button" aria-label="{{k.aria}}" onClick="{{k.press}}" class="tn" style="height:66px;border-radius:12px;border:1px solid #E4E3E7;background:#FFFFFF;color:#1C1214;font-size:22px;font-weight:700">{{k.label}}</button></sc-for></div></section>
+</main>
+<aside style="width:380px;flex:none;background:#1C1214;color:#FFFFFF;padding:20px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="font-size:22px;font-weight:800">Kas di shift ini</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><div style="background:#2A1F22;border-radius:12px;padding:10px 12px"><div style="font-size:13px;color:#C9C2C5">Masuk</div><div class="tn" style="font-size:22px;font-weight:800">{{masukText}}</div></div><div style="background:#2A1F22;border-radius:12px;padding:10px 12px"><div style="font-size:13px;color:#C9C2C5">Keluar</div><div class="tn" style="font-size:22px;font-weight:800">{{keluarText}}</div></div></div>
+<div style="display:flex;flex-direction:column;gap:2px;border-top:1px dashed #4A3F42;padding-top:8px"><sc-for list="{{list}}" as="e" hint-placeholder-count="3"><div style="display:flex;align-items:center;gap:10px;min-height:52px;border-bottom:1px dashed #4A3F42"><span class="tn" style="color:#C9C2C5;width:44px">{{e.jam}}</span><span style="flex:1;display:flex;flex-direction:column"><span style="font-weight:700">{{e.k}}</span><span style="font-size:11px;font-weight:800;border-radius:99px;padding:2px 8px;width:max-content;{{e.labStyle}}">{{e.lab}}</span></span><span class="tn" style="font-weight:800">{{e.amt}}</span></div></sc-for></div>
+<div style="flex:1"></div>
+<p style="margin:0;font-size:13px;color:#C9C2C5;line-height:1.5">Kas masuk dan keluar ikut dihitung saat tutup shift, tidak masuk penjualan.</p>
+</aside>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+const nf=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const CH=['Es batu','Gas','Plastik','Tambah receh'];
+class Component extends DCLogic {
+  constructor(p){super(p);this.state={jenis:'keluar',typed:'25000',note:'Es batu',list:[{j:'masuk',n:50000,k:'Tambah receh',jam:'10.10'},{j:'keluar',n:20000,k:'Gas',jam:'11.20'}]};}
+  renderVals(){
+    const st=this.state;
+    const keys=['1','2','3','4','5','6','7','8','9','000','0','⌫'].map(k=>({label:k,aria:k==='⌫'?'Hapus angka':'Angka '+k,press:()=>{let t=st.typed;if(k==='⌫')t=t.slice(0,-1);else if(t.length<8)t=(t+k).replace(/^0+/,'');this.setState({typed:t});}}));
+    const on='background:#1C1214;color:#FFFFFF;border:1.5px solid #1C1214;',off='background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;';
+    const chips=CH.map(c=>({label:c,pick:()=>this.setState({note:c,jenis:c==='Tambah receh'?'masuk':st.jenis}),style:st.note===c?on:off}));
+    const v=Number(st.typed||0);
+    const list=st.list.map(e=>({k:e.k,jam:e.jam,amt:(e.j==='masuk'?'+':'−')+nf(e.n),lab:e.j==='masuk'?'Kas masuk':'Kas keluar',labStyle:e.j==='masuk'?'background:#E7F5EC;color:#1E7A45;':'background:#E9E8EC;color:#3D3639;'}));
+    const masuk=st.list.filter(e=>e.j==='masuk').reduce((a,e)=>a+e.n,0),keluar=st.list.filter(e=>e.j==='keluar').reduce((a,e)=>a+e.n,0);
+    return {keys:keys,chips:chips,amtText:'Rp'+nf(v),note:st.note,
+      keluarStyle:st.jenis==='keluar'?'background:#FFFFFF;color:#1C1214;':'background:transparent;color:#615A5D;',masukStyle:st.jenis==='masuk'?'background:#FFFFFF;color:#1C1214;':'background:transparent;color:#615A5D;',
+      setKeluar:()=>this.setState({jenis:'keluar'}),setMasuk:()=>this.setState({jenis:'masuk'}),saveText:(st.jenis==='keluar'?'Simpan kas keluar ':'Simpan kas masuk ')+'Rp'+nf(v),
+      save:()=>{if(v<=0)return;this.setState({list:[{j:st.jenis,n:v,k:st.note||'Lainnya',jam:'12.40'}].concat(st.list),typed:''});},
+      list:list,masukText:'Rp'+nf(masuk),keluarText:'Rp'+nf(keluar)};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Buka shift</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#8E1B2E;text-decoration:none}
+button{font-family:inherit;cursor:pointer;margin:0}
+.tn{font-variant-numeric:tabular-nums}
+.afd-logo{-webkit-mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat;mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat}
+</style>
+</helmet>
+<div style="width:1280px;height:800px;display:flex;flex-direction:column;font-family:'Golos Text',system-ui,sans-serif;color:#1C1214;background:#F4F4F6;overflow:hidden;position:relative">
+
+<div style="flex:1;display:flex;align-items:center;justify-content:center;padding:32px">
+<div style="width:620px;background:#FFFFFF;border-radius:24px;padding:32px 36px;display:flex;flex-direction:column;gap:20px;box-sizing:border-box">
+<div><div style="font-size:15px;font-weight:700;color:#615A5D">Jumat, 18 Desember · Shift 1</div><h1 style="margin:6px 0 0;font-size:40px;font-weight:800;letter-spacing:-0.02em">Laci siap, kuah siap.</h1></div>
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:14px;font-weight:700;color:#615A5D">Kasir</div><div style="display:flex;gap:8px"><sc-for list="{{kasir}}" as="k" hint-placeholder-count="2"><button type="button" onClick="{{k.pick}}" style="height:48px;padding:0 20px;border-radius:12px;font-size:16px;font-weight:700;{{k.style}}">{{k.label}}</button></sc-for></div></div>
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:14px;font-weight:700;color:#615A5D">Modal kas awal di laci</div>
+<div class="tn" style="font-size:56px;font-weight:800;line-height:1.05">{{modalText}}</div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"><sc-for list="{{quick}}" as="q" hint-placeholder-count="3"><button type="button" onClick="{{q.pick}}" class="tn" style="height:52px;border-radius:12px;font-size:17px;font-weight:800;{{q.style}}">{{q.label}}</button></sc-for><button type="button" style="height:52px;border-radius:12px;border:1.5px dashed #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700">Nominal lain</button></div></div>
+<sc-if value="{{showHabis}}" hint-placeholder-val="{{true}}"><div style="display:flex;align-items:center;gap:12px;background:#FFF4D6;border:1px solid #B7791F;border-radius:14px;padding:12px 14px"><span style="flex:1;font-size:15px;color:#7A4D00;line-height:1.4"><b>1 menu masih ditandai habis dari kemarin:</b> Bakso Beranak.</span><button type="button" onClick="{{aktifkan}}" style="height:44px;padding:0 14px;border-radius:10px;border:1.5px solid #7A4D00;background:#FFFFFF;color:#7A4D00;font-size:14px;font-weight:700">Aktifkan lagi</button></div></sc-if>
+<sc-if value="{{aktifDone}}" hint-placeholder-val="{{false}}"><div style="font-size:15px;color:#1E7A45;font-weight:700">✓ Semua menu aktif lagi.</div></sc-if>
+<a href="O3-Tablet-Pesanan.dc.html" style="height:64px;border-radius:14px;background:#8E1B2E;color:#FFFFFF;font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center">Buka shift</a>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+const nf=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+class Component extends DCLogic {
+  constructor(p){super(p);this.state={modal:200000,kasir:'Rina',aktif:false};}
+  renderVals(){
+    const st=this.state;
+    const quick=[100000,200000,300000].map(v=>({label:nf(v),pick:()=>this.setState({modal:v}),style:st.modal===v?'background:#FBEDEF;color:#8E1B2E;border:2px solid #8E1B2E;':'background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;'}));
+    const kasir=['Rina','Pemilik'].map(k=>({label:k,pick:()=>this.setState({kasir:k}),style:st.kasir===k?'background:#1C1214;color:#FFFFFF;border:1.5px solid #1C1214;':'background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;'}));
+    return {modalText:'Rp'+nf(st.modal),quick:quick,kasir:kasir,showHabis:!st.aktif,aktifkan:()=>this.setState({aktif:true}),aktifDone:st.aktif};
+  }
+}
+</script>
+</body>
+</html>

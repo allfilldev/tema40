@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Pesanan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#8E1B2E;text-decoration:none}
+button{font-family:inherit;cursor:pointer;margin:0}
+.tn{font-variant-numeric:tabular-nums}
+.afd-logo{-webkit-mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat;mask:url(/_blob/7be78f335ed304ab8d200399bf7956c0) center/contain no-repeat}
+</style>
+</helmet>
+<div style="width:1280px;height:800px;display:flex;flex-direction:column;font-family:'Golos Text',system-ui,sans-serif;color:#1C1214;background:#F4F4F6;overflow:hidden;position:relative">
+<header style="height:64px;flex:none;display:flex;align-items:center;gap:10px;padding:0 16px;background:#FFFFFF;border-bottom:1px solid #E4E3E7;box-sizing:border-box">
+<div style="width:200px"><div style="font-size:18px;font-weight:800">Bakso Lestari</div><div style="font-size:12px;color:#615A5D">Shift 1 · Rina · buka 10.02</div></div>
+<nav aria-label="Menu utama" style="display:flex;gap:2px;flex:1"><a href="O3-Tablet-Pesanan.dc.html" aria-current="page" style="height:44px;padding:0 12px;border-radius:10px;background:#FBEDEF;color:#8E1B2E;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Pesanan</a><a href="T-Meja.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Meja <span class="tn" style="min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:99px;background:#FFF4D6;color:#7A4D00;border:1px solid #B7791F;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center">3</span></a><a href="T-Riwayat.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Riwayat</a><a href="T-Laporan.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Laporan</a><a href="T-Info.dc.html" aria-current="false" style="height:44px;padding:0 12px;border-radius:10px;background:transparent;color:#3D3639;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:4px">Info</a></nav>
+<a href="T-Kas.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"></rect><circle cx="12" cy="12" r="2.5"></circle></svg>Kas</a><button type="button" onClick="{{toggleAtur}}" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;font-size:15px;font-weight:700;{{aturStyle}}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12h8"></path></svg>{{aturLabel}}</button><a href="T-TutupShift.dc.html" style="height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;font-size:15px;font-weight:700;box-sizing:border-box;">Tutup shift</a>
+<a href="T-Login.dc.html" aria-label="Kunci layar" style="width:44px;height:44px;border-radius:12px;border:1.5px solid #85808A;color:#1C1214;display:flex;align-items:center;justify-content:center;box-sizing:border-box"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></a>
+</header>
+
+<div style="flex:1;min-height:0;display:flex">
+<main style="flex:1;min-width:0;padding:14px 16px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<sc-if value="{{atur}}" hint-placeholder-val="{{false}}"><div style="display:flex;align-items:center;gap:12px;background:#FFFFFF;border:1.5px dashed #85808A;border-radius:12px;padding:10px 14px"><span style="flex:1;font-size:15px;color:#3D3639"><b style="color:#1C1214">Ketuk menu yang habis hari ini.</b> Ketuk lagi untuk mengaktifkan. Status habis diatur manual, aplikasi ini tidak menghitung stok.</span><button type="button" onClick="{{toggleAtur}}" style="height:44px;padding:0 16px;border-radius:10px;border:0;background:#1C1214;color:#FFFFFF;font-size:15px;font-weight:700">Selesai</button></div></sc-if>
+<div style="flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-content:start">
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+<section style="display:flex;flex-direction:column;gap:6px">
+<h2 style="margin:0 0 2px;font-size:15px;font-weight:800;padding:0 4px">{{g.label}}</h2>
+<sc-for list="{{g.tiles}}" as="t" hint-placeholder-count="6"><sc-if value="{{t.live}}" hint-placeholder-val="{{true}}"><button type="button" onClick="{{t.add}}" style="position:relative;height:80px;border-radius:14px;padding:0 10px 0 8px;display:flex;align-items:center;gap:10px;text-align:left;box-sizing:border-box;color:#1C1214;{{t.style}}"><span style="width:60px;height:60px;flex:none;border-radius:12px;background:#F4F4F6;display:flex;align-items:center;justify-content:center"><img src="{{t.img}}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit"></span><span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:3px"><span style="font-size:16px;font-weight:700;line-height:1.15">{{t.name}}</span><span class="tn" style="font-size:15px;font-weight:600;color:#615A5D">{{t.price}}</span></span><sc-if value="{{t.showQty}}" hint-placeholder-val="{{false}}"><span class="tn" style="position:absolute;top:6px;left:54px;min-width:24px;height:24px;padding:0 6px;box-sizing:border-box;border-radius:99px;background:#8E1B2E;color:#FFFFFF;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center">{{t.qty}}</span></sc-if></button></sc-if>
+<sc-if value="{{t.habis}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{t.add}}" aria-label="{{t.name}} habis" style="height:80px;border-radius:14px;padding:0 10px 0 8px;display:flex;align-items:center;gap:10px;text-align:left;box-sizing:border-box;background:#F4F4F6;border:1.5px dashed #CFCED4;color:#8A8590"><span style="width:60px;height:60px;flex:none;border-radius:12px;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><img src="{{t.img}}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;opacity:0.3;filter:grayscale(1)"></span><span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;align-items:flex-start"><span style="font-size:16px;font-weight:700;line-height:1.15">{{t.name}}</span><span style="font-size:11px;font-weight:800;background:#E4E3E7;color:#3D3639;border-radius:6px;padding:2px 6px">HABIS</span></span></button></sc-if></sc-for>
+</section>
+</sc-for>
+</div>
+</main>
+<aside aria-label="Keranjang" style="width:400px;flex:none;background:#1C1214;color:#FFFFFF;display:flex;flex-direction:column;box-sizing:border-box">
+<div style="padding:14px 16px 12px;display:flex;flex-direction:column;gap:10px;border-bottom:1px dashed #4A3F42">
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border-radius:14px;background:#2A1F22">
+<button type="button" onClick="{{setMeja}}" style="height:44px;border-radius:10px;font-size:15px;font-weight:700;{{modeMejaStyle}}">Makan di sini</button>
+<button type="button" onClick="{{setBungkus}}" style="height:44px;border-radius:10px;font-size:15px;font-weight:700;{{modeBungkusStyle}}">Bungkus</button>
+</div>
+<sc-if value="{{isMeja}}" hint-placeholder-val="{{true}}"><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px"><sc-for list="{{mejas}}" as="mj" hint-placeholder-count="8"><button type="button" onClick="{{mj.pick}}" aria-label="Meja {{mj.label}}" class="tn" style="height:48px;border-radius:10px;font-size:17px;font-weight:800;{{mj.style}}">{{mj.label}}</button></sc-for></div></sc-if>
+</div>
+<div style="flex:1;min-height:0;overflow:hidden;padding:12px 10px;display:flex;flex-direction:column;gap:2px">
+<div style="padding:0 8px 6px;font-size:22px;font-weight:800">{{cartTitle}}</div>
+<sc-if value="{{isMeja}}" hint-placeholder-val="{{true}}">
+<div style="display:flex;justify-content:space-between;padding:2px 8px;font-size:12px;font-weight:700;color:#C9C2C5"><span>Ronde 1 · tersimpan 11.48</span><span class="tn">{{r1Text}}</span></div>
+<sc-for list="{{r1}}" as="r" hint-placeholder-count="2"><div style="display:flex;gap:10px;padding:4px 8px;color:#C9C2C5;font-size:14px"><span class="tn" style="width:30px">{{r.qty}}</span><span style="flex:1">{{r.name}}</span><span class="tn">{{r.amt}}</span></div></sc-for>
+<div style="border-top:1px dashed #4A3F42;margin:8px 8px"></div>
+</sc-if>
+<div style="display:flex;justify-content:space-between;padding:2px 8px;font-size:12px;font-weight:700;color:#F4A9B5"><span>{{r2Label}}</span><span class="tn">{{r2Text}}</span></div>
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="3">
+<button type="button" onClick="{{l.open}}" style="width:100%;min-height:52px;border-radius:10px;padding:6px 8px;display:flex;gap:10px;align-items:flex-start;text-align:left;color:#FFFFFF;{{l.style}}">
+<span class="tn" style="width:30px;font-size:16px;font-weight:800">{{l.qty}}</span>
+<span style="flex:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:16px;font-weight:700">{{l.name}}</span><sc-if value="{{l.hasOpt}}" hint-placeholder-val="{{true}}"><span style="font-size:13px;color:#C9C2C5">{{l.opt}}</span></sc-if></span>
+<span class="tn" style="font-size:16px;font-weight:700">{{l.amt}}</span>
+</button>
+</sc-for>
+<sc-if value="{{noLines}}" hint-placeholder-val="{{false}}"><div style="margin:auto;padding:24px 8px;text-align:center;color:#C9C2C5;font-size:16px;line-height:1.5"><div style="font-size:20px;font-weight:800;color:#FFFFFF;margin-bottom:4px">Kuah sudah panas.</div>Ketuk menu untuk mulai.<br>Ketuk baris pesanan untuk pilihan.</div></sc-if>
+<sc-if value="{{showFee}}" hint-placeholder-val="{{false}}"><div style="display:flex;justify-content:space-between;padding:6px 8px;font-size:14px;color:#C9C2C5"><span>Biaya bungkus</span><span class="tn">{{feeText}}</span></div></sc-if>
+</div>
+<div style="padding:12px 16px 14px;border-top:1px dashed #4A3F42"><div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font-size:15px;font-weight:700;color:#C9C2C5">Total · {{countText}}</span><span class="tn" style="font-size:40px;font-weight:800;line-height:1">{{totalText}}</span></div></div>
+<div style="background:#FFFFFF;padding:12px 16px 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+<a href="T-Meja.dc.html" style="height:60px;border-radius:12px;border:1.5px solid #8E1B2E;background:#FFFFFF;color:#8E1B2E;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center;box-sizing:border-box">Simpan ke meja</a>
+<a href="O3-Tablet-Bayar.dc.html" style="height:60px;border-radius:12px;background:#8E1B2E;color:#FFFFFF;font-size:17px;font-weight:800;display:flex;align-items:center;justify-content:center">Bayar</a>
+</div>
+</aside>
+</div>
+<sc-if value="{{hasDetail}}" hint-placeholder-val="{{false}}">
+<button type="button" aria-label="Tutup pilihan" onClick="{{close}}" style="position:absolute;inset:0;background:rgba(28,18,20,0.45);border:0;padding:0"></button>
+<aside aria-label="Pilihan detail" style="position:absolute;top:64px;right:0;bottom:0;width:440px;background:#FFFFFF;display:flex;flex-direction:column;box-sizing:border-box;padding:20px 24px;gap:16px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+<div style="font-size:22px;font-weight:800">{{dTitle}}</div>
+<button type="button" aria-label="Tutup" onClick="{{close}}" style="width:48px;height:48px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;color:#1C1214;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<button type="button" onClick="{{pisah}}" style="height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:16px;font-weight:700;{{pisahStyle}}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l-3 4 3 4M19 8l3 4-3 4"></path></svg>Pisah 1 porsi</button>
+<sc-if value="{{showMi}}" hint-placeholder-val="{{true}}">
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:13px;font-weight:700;color:#615A5D">Mi</div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px"><sc-for list="{{miOpts}}" as="o" hint-placeholder-count="4"><button type="button" onClick="{{o.pick}}" style="height:48px;border-radius:12px;font-size:15px;font-weight:700;{{o.style}}">{{o.label}}</button></sc-for></div></div>
+</sc-if>
+<sc-if value="{{showKuah}}" hint-placeholder-val="{{true}}">
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:13px;font-weight:700;color:#615A5D">Kuah</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px"><sc-for list="{{kuahOpts}}" as="o" hint-placeholder-count="2"><button type="button" onClick="{{o.pick}}" style="height:48px;border-radius:12px;font-size:15px;font-weight:700;{{o.style}}">{{o.label}}</button></sc-for></div></div>
+</sc-if>
+<sc-if value="{{showChips}}" hint-placeholder-val="{{true}}">
+<div style="display:flex;flex-direction:column;gap:8px"><div style="font-size:13px;font-weight:700;color:#615A5D">Catatan cepat</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{noteChips}}" as="c" hint-placeholder-count="6"><button type="button" onClick="{{c.pick}}" style="height:44px;padding:0 14px;border-radius:99px;font-size:14px;font-weight:600;{{c.style}}">{{c.label}}</button></sc-for></div></div>
+</sc-if>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+<div style="font-size:13px;font-weight:700;color:#615A5D">Jumlah porsi</div>
+<div style="display:flex;align-items:center;gap:8px">
+<button type="button" aria-label="Kurangi" onClick="{{dDec}}" style="width:48px;height:48px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;font-size:22px;font-weight:700;color:#1C1214">−</button>
+<div class="tn" style="min-width:44px;text-align:center;font-size:24px;font-weight:800">{{dQty}}</div>
+<button type="button" aria-label="Tambah" onClick="{{dInc}}" style="width:48px;height:48px;border-radius:12px;border:1.5px solid #85808A;background:#FFFFFF;font-size:22px;font-weight:700;color:#1C1214">+</button>
+</div></div>
+<div style="flex:1"></div>
+<div style="display:flex;gap:12px">
+<button type="button" onClick="{{dDel}}" style="height:56px;padding:0 18px;border-radius:12px;border:1.5px solid #C8341A;background:#FFFFFF;color:#C8341A;font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M5 7l1 13h12l1-13M9 7V4h6v3"></path></svg>Hapus</button>
+<button type="button" onClick="{{close}}" style="flex:1;height:56px;border-radius:12px;border:0;background:#8E1B2E;color:#FFFFFF;font-size:17px;font-weight:700">Simpan</button>
+</div>
+</aside>
+</sc-if><sc-if value="{{hasToast}}" hint-placeholder-val="{{false}}">
+<div role="status" style="position:absolute;left:16px;bottom:20px;display:flex;align-items:center;gap:12px;background:#1C1214;color:#FFFFFF;border-radius:12px;padding:6px 6px 6px 16px;font-size:15px;font-weight:600">
+<span>{{toast}}</span>
+<sc-if value="{{canUndo}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{undo}}" style="height:44px;padding:0 14px;border-radius:10px;border:1.5px solid #F4A9B5;background:transparent;color:#F4A9B5;font-size:15px;font-weight:700">Urungkan</button></sc-if>
+<button type="button" aria-label="Tutup pesan" onClick="{{closeToast}}" style="width:44px;height:44px;border-radius:10px;border:0;background:transparent;color:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+const MENU=[
+{id:'halus',n:'Bakso Halus',p:15000,c:'bakso'},{id:'urat',n:'Bakso Urat',p:18000,c:'bakso'},{id:'campur',n:'Bakso Campur',p:20000,c:'bakso'},{id:'telur',n:'Bakso Telur',p:20000,c:'bakso'},{id:'beranak',n:'Bakso Beranak',p:25000,c:'bakso',habis:true},{id:'mercon',n:'Bakso Mercon',p:22000,c:'bakso'},
+{id:'ma',n:'Mi Ayam',p:13000,c:'mi'},{id:'mab',n:'Mi Ayam Bakso',p:18000,c:'mi'},{id:'map',n:'Mi Ayam Pangsit',p:16000,c:'mi'},{id:'mac',n:'Mi Ayam Ceker',p:17000,c:'mi'},{id:'mak',n:'Mi Ayam Komplit',p:22000,c:'mi'},
+{id:'bh',n:'Bakso halus 1 butir',p:2500,c:'tambah'},{id:'bu',n:'Bakso urat 1 butir',p:3500,c:'tambah'},{id:'tahu',n:'Tahu bakso',p:3000,c:'tambah'},{id:'pg',n:'Pangsit goreng',p:2000,c:'tambah'},{id:'ceker',n:'Ceker',p:3000,c:'tambah'},{id:'telurr',n:'Telur rebus',p:4000,c:'tambah'},{id:'krupuk',n:'Kerupuk',p:2000,c:'tambah'},
+{id:'esteh',n:'Es Teh',p:5000,c:'minum'},{id:'teh',n:'Teh Hangat',p:4000,c:'minum'},{id:'esjeruk',n:'Es Jeruk',p:7000,c:'minum'},{id:'jeruk',n:'Jeruk Hangat',p:6000,c:'minum'},{id:'air',n:'Air Mineral',p:4000,c:'minum'},{id:'estehj',n:'Es Teh Jumbo',p:7000,c:'minum'}];
+const IMG={bakso:'/_blob/4dbe8f51dd087a7cbe5d330a89cc4e73',mi:'/_blob/a60910205aaa23517b184a252ec63418',tambah:'/_blob/f0784c1ce1318f58cebcd003e9515356',esteh:'/_blob/ed8cfec8ba68734e6d2085c158b5e93f',jeruk:'/_blob/c28096c3da64f6e0650bfaf7be1a77b7',air:'/_blob/dcdc606874075e193ae64ec479a2a667'};
+const S={"tileOn": "background:#FFFFFF;border:2px solid #8E1B2E;", "tileOff": "background:#FFFFFF;border:2px solid #FFFFFF;", "catOn": "background:#8E1B2E;color:#FFFFFF;border:1.5px solid #8E1B2E;", "catOff": "background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;", "rowOn": "background:#3A2E31;border:0;", "rowOff": "background:transparent;border:0;", "mejaOn": "background:#FFFFFF;color:#1C1214;border:1.5px solid #FFFFFF;", "mejaOff": "background:transparent;color:#FFFFFF;border:1.5px solid #6E6265;", "mejaBusy": "background:#FFF4D6;color:#7A4D00;border:1.5px solid #B7791F;", "modeOn": "background:#FFFFFF;color:#1C1214;border:0;", "modeOff": "background:transparent;color:#C9C2C5;border:0;", "segOn": "background:#FBEDEF;color:#8E1B2E;border:2px solid #8E1B2E;", "segOff": "background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;", "chipOn": "background:#8E1B2E;color:#FFFFFF;border:1.5px solid #8E1B2E;", "chipOff": "background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;", "pisahOn": "background:#FFFFFF;color:#1C1214;border:1.5px solid #1C1214;", "pisahOff": "background:#F4F4F6;color:#8A8590;border:1.5px solid #E4E3E7;", "tileAtur": "background:#FFFFFF;border:2px dashed #85808A;", "aturOn": "background:#1C1214;color:#FFFFFF;border:1.5px solid #1C1214;", "aturOff": "background:#FFFFFF;color:#1C1214;border:1.5px solid #85808A;"};
+const INIT={};
+
+const CATS=[['bakso','Bakso'],['mi','Mi Ayam'],['tambah','Tambahan'],['minum','Minuman']];
+const R1=[['mab',2,'kuah pisah'],['esteh',6,'']];
+const MI=['Kuning','Bihun','Campur','Tanpa mi'],KUAH=['Campur','Pisah'];
+const CHIPS=['Tanpa seledri','Tanpa bawang goreng','Sambal pisah','Tanpa sawi','Kuah banyak','Tidak pedas'];
+const nf=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const rp=n=>'Rp'+nf(n);
+const byId=id=>MENU.find(m=>m.id===id);
+const FOTO={halus:'/_blob/5433fefd29d51427f327f8ddd1255fa5',urat:'/_blob/ae108e257a2c56b422fddcd02d45637c',campur:'/_blob/373c4e86616ee0ba8cc83e460043380a',telur:'/_blob/01c4996548a92c6ecb362e096c19a878',beranak:'/_blob/ad07c26038ac75c1a3ac99a305180b2d',mercon:'/_blob/61e761a026269fbf8fdc99f5f8385296',ma:'/_blob/d73de7c8fdd8bede3e935872fa07c90d',mab:'/_blob/eb7f6a3246557473099f1b143ae7b499',map:'/_blob/0c6853739a99dac711f48f177527a0a1',mac:'/_blob/7fb91a1e31f14a0b178e45d80e00ba56',mak:'/_blob/0cfb2b80fd87e9999051ebfed400e90f',bh:'/_blob/71dc55553017a45f4007780b9efc02f4',bu:'/_blob/69c1a852c77064cd97e46c1ddf5955bd',tahu:'/_blob/ffbac6d0b3c9808f6f678e97b5b8ba73',pg:'/_blob/090ebde90d0b7eccc9bd1cd0880ee734',ceker:'/_blob/5c57cb29a7a8c0cc9f13ed961422dc72',telurr:'/_blob/597fa1563ca67f06911794b2bf8b0655',krupuk:'/_blob/26b2aa32ac12f2a1af2927b8e28fb330',esteh:'/_blob/19ed3390dbbf888d723fb4b696f54d3c',teh:'/_blob/e4ee4d4d6ff3a1af0ae345d9e3e288a0',esjeruk:'/_blob/161ff815b08197b5e8a39bcf0e4b1e6f',jeruk:'/_blob/b38c1f366abea1e1b4787fa13c7525e6',air:'/_blob/52f54cca2e3f993d30ad8af4aac42445',estehj:'/_blob/6ff8ea8bce05c8f2835b96c48574686b'};
+function imgOf(m){if(FOTO[m.id])return FOTO[m.id];if(m.c==='bakso')return IMG.bakso;if(m.c==='mi')return IMG.mi;if(m.c==='tambah')return IMG.tambah;if(m.id==='esjeruk'||m.id==='jeruk')return IMG.jeruk;if(m.id==='air')return IMG.air;return IMG.esteh;}
+function def(id){const c=byId(id).c;return c==='bakso'?{mi:'Campur',kuah:'Campur'}:c==='mi'?{mi:'',kuah:'Pisah'}:{mi:'',kuah:''};}
+function mk(id,q){return Object.assign({id:id,q:q,notes:[]},def(id));}
+function optText(l){const c=byId(l.id).c;const a=[];if(c==='bakso'){a.push(l.mi==='Tanpa mi'?'tanpa mi':'mi '+l.mi.toLowerCase());a.push('kuah '+l.kuah.toLowerCase());}if(c==='mi')a.push('kuah '+l.kuah.toLowerCase());l.notes.forEach(n=>a.push(n.toLowerCase()));return a.join(', ');}
+function same(a,b){return a.id===b.id&&a.mi===b.mi&&a.kuah===b.kuah&&a.notes.join('|')===b.notes.join('|');}
+class Component extends DCLogic {
+  constructor(props){super(props);this.state=Object.assign({lines:[mk('urat',4),mk('tahu',2),mk('esjeruk',1)],mode:'meja',meja:3,cat:'bakso',sel:-1,toast:'',undo:null,sheet:false,atur:false,habis:['beranak']},INIT);if(INIT.empty)this.state.lines=[];}
+  toggleAtur(){this.setState({atur:!this.state.atur,toast:''});}
+  add(id){const m=byId(id);const hb=this.state.habis;if(this.state.atur){this.setState({habis:hb.indexOf(id)>=0?hb.filter(x=>x!==id):hb.concat([id])});return;}if(hb.indexOf(id)>=0){this.setState({toast:m.n+' habis hari ini',undo:null});return;}const lines=this.state.lines.slice();const nl=mk(id,1);const i=lines.findIndex(l=>same(l,nl));if(i>=0)lines[i]=Object.assign({},lines[i],{q:lines[i].q+1});else lines.push(nl);this.setState({lines:lines,toast:''});}
+  dec(i){const lines=this.state.lines.slice();const l=lines[i];if(l.q>1){lines[i]=Object.assign({},l,{q:l.q-1});this.setState({lines:lines});return;}lines.splice(i,1);this.setState({lines:lines,sel:-1,toast:byId(l.id).n+' dihapus',undo:{i:i,l:l}});}
+  inc(i){const lines=this.state.lines.slice();lines[i]=Object.assign({},lines[i],{q:lines[i].q+1});this.setState({lines:lines});}
+  del(i){const lines=this.state.lines.slice();const l=lines[i];lines.splice(i,1);this.setState({lines:lines,sel:-1,toast:byId(l.id).n+' dihapus',undo:{i:i,l:l}});}
+  undo(){const u=this.state.undo;if(!u)return;const lines=this.state.lines.slice();lines.splice(u.i,0,u.l);this.setState({lines:lines,undo:null,toast:''});}
+  setOpt(f,v){const s=this.state.sel;const lines=this.state.lines.slice();const o={};o[f]=v;lines[s]=Object.assign({},lines[s],o);this.setState({lines:lines});}
+  note(n){const s=this.state.sel;const lines=this.state.lines.slice();const l=lines[s];const notes=l.notes.indexOf(n)>=0?l.notes.filter(x=>x!==n):l.notes.concat([n]);lines[s]=Object.assign({},l,{notes:notes});this.setState({lines:lines});}
+  pisah(){const s=this.state.sel;const lines=this.state.lines.slice();const l=lines[s];if(l.q<2)return;lines[s]=Object.assign({},l,{q:l.q-1});lines.splice(s+1,0,Object.assign({},l,{q:1,notes:l.notes.slice()}));this.setState({lines:lines,sel:s+1});}
+  renderVals(){
+    const st=this.state;const lines=st.lines;
+    const qtyOf=id=>lines.filter(l=>l.id===id).reduce((a,l)=>a+l.q,0);
+    const tile=m=>{const q=qtyOf(m.id);const h=st.habis.indexOf(m.id)>=0;return {name:m.n,price:nf(m.p),qty:String(q),showQty:q>0&&!st.atur,live:!h,habis:h,add:()=>this.add(m.id),img:imgOf(m),style:st.atur?(S.tileAtur||S.tileOff):(q>0?S.tileOn:S.tileOff)};};
+    const groups=CATS.map(c=>({label:c[1],tiles:MENU.filter(m=>m.c===c[0]).map(tile)}));
+    const chips=CATS.map(c=>({label:c[1],pick:()=>this.setState({cat:c[0]}),style:st.cat===c[0]?S.catOn:S.catOff}));
+    const hpTiles=MENU.filter(m=>m.c===st.cat).map(tile);
+    const isMeja=st.mode==='meja';
+    const r1=R1.map(r=>({qty:r[1]+'x',name:byId(r[0]).n,opt:r[2],hasOpt:!!r[2],amt:nf(byId(r[0]).p*r[1])}));
+    const r1Sum=R1.reduce((a,r)=>a+byId(r[0]).p*r[1],0);
+    const r2Sum=lines.reduce((a,l)=>a+byId(l.id).p*l.q,0);
+    const porsi=lines.filter(l=>byId(l.id).c==='bakso'||byId(l.id).c==='mi').reduce((a,l)=>a+l.q,0);
+    const fee=isMeja?0:porsi*1000;
+    const total=(isMeja?r1Sum:0)+r2Sum+fee;
+    const count=lines.reduce((a,l)=>a+l.q,0)+(isMeja?8:0);
+    const ls=lines.map((l,i)=>{const o=optText(l);return {qty:l.q+'x',name:byId(l.id).n,opt:o,hasOpt:!!o,amt:nf(byId(l.id).p*l.q),open:()=>this.setState({sel:i}),dec:()=>this.dec(i),inc:()=>this.inc(i),style:i===st.sel?S.rowOn:S.rowOff};});
+    const mejas=[1,2,3,4,5,6,7,8].map(n=>({label:String(n),pick:()=>this.setState({meja:n}),style:st.meja===n?S.mejaOn:(n===5||n===7?S.mejaBusy:S.mejaOff),busy:n===5||n===7}));
+    const d=st.sel>=0?lines[st.sel]:null;const dc=d?byId(d.id).c:'';
+    return {
+      groups:groups,chips:chips,hpTiles:hpTiles,r1:r1,lines:ls,hasLines:lines.length>0,noLines:lines.length===0,
+      r1Text:nf(r1Sum),r2Text:nf(r2Sum),feeText:nf(fee),showFee:!isMeja&&fee>0,totalText:rp(total),payText:'Bayar '+rp(total),countText:count+' item',
+      isMeja:isMeja,isBungkus:!isMeja,setMeja:()=>this.setState({mode:'meja'}),setBungkus:()=>this.setState({mode:'bungkus'}),
+      modeMejaStyle:isMeja?S.modeOn:S.modeOff,modeBungkusStyle:!isMeja?S.modeOn:S.modeOff,mejas:mejas,mejaText:'Meja '+st.meja,
+      cartTitle:isMeja?'Meja '+st.meja:'Bungkus',r2Label:isMeja?'Ronde 2 · baru':'Pesanan bungkus',
+      hasToast:!!st.toast,toast:st.toast,canUndo:!!st.undo,undo:()=>this.undo(),closeToast:()=>this.setState({toast:'',undo:null}),
+      hasDetail:!!d,close:()=>this.setState({sel:-1}),dName:d?byId(d.id).n:'',dQty:d?String(d.q):'',dTitle:d?byId(d.id).n+' · '+d.q+' porsi':'',
+      showMi:dc==='bakso',showKuah:dc==='bakso'||dc==='mi',showChips:dc==='bakso'||dc==='mi',canPisah:!!d&&d.q>1,
+      pisah:()=>this.pisah(),pisahStyle:d&&d.q>1?S.pisahOn:S.pisahOff,
+      miOpts:MI.map(v=>({label:v,pick:()=>this.setOpt('mi',v),style:d&&d.mi===v?S.segOn:S.segOff})),
+      kuahOpts:KUAH.map(v=>({label:v,pick:()=>this.setOpt('kuah',v),style:d&&d.kuah===v?S.segOn:S.segOff})),
+      noteChips:CHIPS.map(n=>({label:n,pick:()=>this.note(n),style:d&&d.notes.indexOf(n)>=0?S.chipOn:S.chipOff})),
+      dDec:()=>this.dec(st.sel),dInc:()=>this.inc(st.sel),dDel:()=>this.del(st.sel),
+      atur:st.atur,notAtur:!st.atur,toggleAtur:()=>this.toggleAtur(),aturLabel:st.atur?'Selesai atur':'Atur habis',aturStyle:st.atur?S.aturOn:S.aturOff,habisCount:String(st.habis.length),
+      sheet:st.sheet,openSheet:()=>this.setState({sheet:true}),closeSheet:()=>this.setState({sheet:false,sel:-1})
+    };
+  }
+}
+
+</script>
+</body>
+</html>
